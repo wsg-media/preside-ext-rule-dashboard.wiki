@@ -30,10 +30,28 @@ Below is an example of what you need to do, this is set to run every 15 minutes.
 
 # How to use
 
-The extension uses the Rules Engine built into Preside, 
+The extension uses the Rules Engine built into Preside, so any rules you want to see the stats over time for, you'd best create in the usual manor first.
 
+![](https://www.wsg-media.com/uploads/assets/uploaded/a9d235c6-9592-4b52-ad74aa59462c498d.jpg)
 
+In the preside admin, click on the _dashboard_ link on the left side bar, then click on the _configure rules_ button on the right.
 
+![](https://www.wsg-media.com/uploads/assets/uploaded/4f768da6-3d3c-47c4-99def209ef1ab1ee.jpg)
+
+For each rule you want to report on, create a new _dashboard rule_, and select the rule and also when you want to calculate the stats for. You'll typically want to set the cron job to run once a day e.g. _0 0 11 1/1 * ?_ will be 11am daily.
+
+![](https://www.wsg-media.com/uploads/assets/uploaded/2ab8a021-9328-4634-b4e26bcc025fc0dd.jpg)
+
+Go back to the main dashboard, then edit one of the dashboard panels shown via clicking on the respective cog icon. Select any dashboard rules setup in the previous step (you can have multiple per panel), the pick graph style etc
+
+![](https://www.wsg-media.com/uploads/assets/uploaded/5cc919e3-82a7-448b-b74e8e600af143fe.png)
+
+That's it, happy days
 
 # Roadmap
 
+* At the moment the admin dashboard extension only supports having once instance of the same widget per page. 
+* Configure number of widgets being displayed.
+* Optionally be able to record the users/object id's who qualify for the rule, rather than just the counts
+* Graph on user/object property breakdown, rather than just stats over time
+* Alerts on conditions, e.g. if you are monitoring registered users and non-activated users and more than 50% of non-activated users don't activate on a day, then raise admin alert.
